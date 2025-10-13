@@ -1,0 +1,11 @@
+streamlit>=1.38
+yfinance>=0.2.52
+pandas>=2.2
+numpy>=1.26
+plotly>=5.22
+tqdm>=4.66
+scipy>=1.11.0
+# optional (for quantum forecaster)
+qiskit>=1.2.4
+qiskit-machine-learning>=0.7.2
+torch>=2.2

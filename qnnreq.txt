@@ -1,0 +1,17 @@
+# Core Python libraries
+numpy>=1.26.0
+pandas>=2.2.0
+os-sys  # optional placeholder (part of stdlib, PyCharm warning only)
+
+# Visualization & dashboard
+plotly>=5.22.0
+streamlit>=1.38.0
+
+# Quantum + machine learning stack
+torch>=2.2.0
+qiskit>=1.2.4
+qiskit-machine-learning>=0.7.2
+
+# Utilities
+tqdm>=4.66.0
+yfinance>=0.2.52
