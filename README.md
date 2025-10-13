@@ -1,6 +1,6 @@
 # Quantum Risk Analyzer
 
-**Quantum Risk Analyzer** is a financial risk assessment tool that combines traditional portfolio analysis with quantum neural networks to provide smarter investment insights. Analyze S&P 500 stocks, run Monte Carlo simulations, and get AI-powered risk predictions—all through an intuitive web interface. Think of it as your personal financial analyst powered by quantum computing.
+**Quantum Risk Analyzer** is a financial risk assessment tool that combines traditional portfolio analysis with quantum neural networks to provide smarter investment insights. Analyze S&P 500 stocks, run Monte Carlo simulations, and get AI-powered risk predictions through an intuitive web interface. Think of it as your personal financial analyst powered by quantum computing. This was my first time using Qiskit and I had so much fun coding this!
 
 ---
 
