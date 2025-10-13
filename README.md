@@ -9,14 +9,14 @@
 ### Portfolio Analysis in Action
 **Search any S&P 500 stock and instantly view its volatility, liquidity risk, and quantum-predicted risk trends.** The dashboard provides visual breakdowns of individual stock performance with interactive charts.
 
-![Portfolio Analysis Demo](demo1.gif)
+![Portfolio Analysis Demo](demo2.gif)
 
 ---
 
 ### Monte Carlo Simulations & Projections
 **Run thousands of financial scenarios to project your portfolio's future performance.** Set your investment horizon (1-10 years), define risk thresholds, and get a clear YES/NO investment verdict based on expected returns, downside probability, and quantum risk scores.
 
-![Financial Scenarios Demo](demo2.gif)
+![Financial Scenarios Demo](demo1.gif)
 
 ---
 
