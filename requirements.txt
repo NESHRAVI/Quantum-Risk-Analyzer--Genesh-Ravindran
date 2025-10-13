@@ -6,5 +6,5 @@ plotly>=5.22
 tqdm>=4.66
 scipy>=1.11.0
 qiskit>=1.2.0
-qiskit-machine-learning>=0.7.0
 torch==2.0.1
+--extra-index-url https://download.pytorch.org/whl/cpu
